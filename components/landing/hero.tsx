@@ -8,7 +8,7 @@ const WHATSAPP_LINK = "https://wa.me/999999999?text=Olá! Gostaria de fazer uma 
 
 export function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center bg-background overflow-hidden">
+    <section className="relative min-h-[90vh] lg:min-h-[80vh] flex items-center bg-background overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -19,7 +19,7 @@ export function Hero() {
       </div>
 
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12 items-center">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12 items-center mt-20">
           {/* Image Side - 40% */}
           <motion.div 
             className="lg:col-span-2 order-2 lg:order-1"

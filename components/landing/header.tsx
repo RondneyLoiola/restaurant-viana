@@ -94,7 +94,7 @@ export function Header() {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden bg-background border-t border-border"
           >
-            <div className="container mx-auto px-4 py-4">
+            <div className="container mx-auto px-4 py-4 mb-6">
               <nav className="flex flex-col gap-2">
                 {navLinks.map((link) => (
                   <a

@@ -17,7 +17,7 @@ import { CookieBanner } from '@/components/landing/cookie-banner'
 
 export default function Home() {
   return (
-    <main className="min-h-screen pb-16 md:pb-0">
+    <main className="min-h-screen pb-16 md:pb-0 overflow-x-hidden">
       <Header />
       
       {/* Hero Section */}
